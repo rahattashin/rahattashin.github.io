@@ -78,11 +78,11 @@
   if (!el) return;
 
   const phrases = [
-    'QA Engineer',
-    'Test Automation Engineer',
+    'SDET',
+    'Test Automation Architect',
     'Playwright Expert',
-    'API Testing Specialist',
-    'CI/CD Advocate',
+    'Healthcare SaaS QA',
+    'CI/CD Quality Engineer',
   ];
 
   let phraseIdx = 0;
